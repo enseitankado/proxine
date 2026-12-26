@@ -75,7 +75,7 @@ SOURCES: dict[str, list[Source]] = {
         ("https://raw.githubusercontent.com/anutmagang/Free-HighQuality-Proxy-Socks/main/results/http.txt", "regex"),
         ("https://raw.githubusercontent.com/yemixzy/free-proxy-list/main/proxies/http.txt", "regex"),
         # v2.5'te eklenen (2026-05-31 araştırması, Jaccard sim < %50, n >= 20):
-        ("https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/http.txt", "regex"),
+        ("https://github-proxy-list.shawty.club/http.txt", "regex"),
         ("https://raw.githubusercontent.com/Munachukwuw/Best-Free-Proxys/main/http.txt", "regex"),
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_all.txt", "regex"),
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_nossl.txt", "regex"),
@@ -151,7 +151,7 @@ SOURCES: dict[str, list[Source]] = {
         # v2.3'te eklenen (agent araştırması):
         ("https://raw.githubusercontent.com/r00tee/Proxy-List/main/Https.txt", "regex"),
         # v2.5'te eklenen (2026-05-31 araştırması, Jaccard sim < %50, n >= 20):
-        ("https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/https.txt", "regex"),
+        ("https://github-proxy-list.shawty.club/https.txt", "regex"),
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/all_ssl.txt", "regex"),
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/http_ssl.txt", "regex"),
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/all_ssl_elite.txt", "regex"),
@@ -231,7 +231,7 @@ SOURCES: dict[str, list[Source]] = {
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks4_all.txt", "regex"),
         ("https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks4.txt", "regex"),
         ("https://raw.githubusercontent.com/naravid19/checked-proxies/main/proxies/socks4.txt", "regex"),
-        ("https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks4.txt", "regex"),
+        ("https://github-proxy-list.shawty.club/socks4.txt", "regex"),
         ("https://raw.githubusercontent.com/Munachukwuw/Best-Free-Proxys/main/socks4.txt", "regex"),
         ("https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/out-files/socks4.txt", "regex"),
         ("https://raw.githubusercontent.com/IPParrot/proxy_ips/main/proxies/socks4.txt", "regex"),
@@ -304,7 +304,7 @@ SOURCES: dict[str, list[Source]] = {
         ("https://raw.githubusercontent.com/VPSLabCloud/VPSLab-Free-Proxy-List/main/socks5_all.txt", "regex"),
         ("https://raw.githubusercontent.com/naravid19/checked-proxies/main/proxies/socks5.txt", "regex"),
         ("https://raw.githubusercontent.com/alphaa1111/proxyscraper/main/proxies/socks.txt", "regex"),
-        ("https://raw.githubusercontent.com/Tsprnay/Proxy-lists/master/proxies/socks5.txt", "regex"),
+        ("https://github-proxy-list.shawty.club/socks5.txt", "regex"),
         ("https://raw.githubusercontent.com/Firmfox/Proxify/main/proxies/socks5.txt", "regex"),
         ("https://raw.githubusercontent.com/i-am-unbekannt/BLITZPROXY/main/out-files/socks5.txt", "regex"),
         ("https://raw.githubusercontent.com/Munachukwuw/Best-Free-Proxys/main/socks5.txt", "regex"),
